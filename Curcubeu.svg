@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1402mm" height="1009mm" viewBox="0 0 1402 1009">
+  <title>Curcubeu • cinci benzi decupabile • 1402 × 1009 mm</title>
+  <desc>Contururi închise pentru autocolant. Scara 1 la 1. Fiecare bandă are lățimea 100 mm. Spațiul dintre culori este transparent, de 11 mm.</desc>
+  <path id="banda-1" fill="#B86040" d="M0 1009V701 A701 701 0 0 1 1402 701 V1009 H1302 V701 A601 601 0 0 0 100 701 V1009 Z"/>
+  <path id="banda-2" fill="#DAC2A0" d="M111 1009V701 A590 590 0 0 1 1291 701 V1009 H1191 V701 A490 490 0 0 0 211 701 V1009 Z"/>
+  <path id="banda-3" fill="#799288" d="M222 1009V701 A479 479 0 0 1 1180 701 V1009 H1080 V701 A379 379 0 0 0 322 701 V1009 Z"/>
+  <path id="banda-4" fill="#C88F50" d="M333 1009V701 A368 368 0 0 1 1069 701 V1009 H969 V701 A268 268 0 0 0 433 701 V1009 Z"/>
+  <path id="banda-5" fill="#889B9B" d="M444 1009V701 A257 257 0 0 1 958 701 V1009 H858 V701 A157 157 0 0 0 544 701 V1009 Z"/>
+</svg>
